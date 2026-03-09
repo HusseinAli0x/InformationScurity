@@ -58,3 +58,11 @@ def vigenere_decrypt(ciphertext, key):
             plaintext += c
             
     return plaintext
+
+int("=== Vigenère Cipher Program ===")
+message = input("Enter the message: ")
+key = input("Enter the keyword: ")
+encrypted = vigenere_encrypt(message, key)
+decrypted = vigenere_decrypt(encrypted, key)
+print("\nPrepared Plaintext:", prepare_vigenere_text(message))
+print("Prepared Key :", generate_vigenere_key(message, key))
